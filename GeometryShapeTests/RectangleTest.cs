@@ -6,6 +6,7 @@ using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 using Rectangle = Geometryshape1.Rectangle;
+using Xunit;
 
 namespace GeometryShapeTests
 {
