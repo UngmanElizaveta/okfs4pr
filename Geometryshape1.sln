@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36203.30 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Geometryshape1", "Geometryshape1.csproj", "{BA72D663-EC21-4B15-B8BA-37C3669882CC}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{BA72D663-EC21-4B15-B8BA-37C3669882CC}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{BA72D663-EC21-4B15-B8BA-37C3669882CC}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{BA72D663-EC21-4B15-B8BA-37C3669882CC}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{BA72D663-EC21-4B15-B8BA-37C3669882CC}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {2FD26D40-B2E0-4C61-A4CD-423E70984385}
+	EndGlobalSection
+EndGlobal
